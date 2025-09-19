@@ -1,3 +1,9 @@
+# 📋 Assessment Link
+1. Please read the README.md file, and watch related videos.
+2. Please complete the start_activty.pdf
+3. Please complete the quiz here: [GitHub Starter Quiz](https://github.com/Coleg-Gwent-BGLZ-Programming/coleg-gwent-bglz-unit4-introduction-to-github-github-starter-course/issues/1)
+   
+
 # :wave: The Basics of Git and GitHub 
 
 ## 🤓 Course overview and learning outcomes 
